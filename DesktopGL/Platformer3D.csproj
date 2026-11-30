@@ -32,7 +32,17 @@
     <Compile Include="..\Source\**\*.cs" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Remove="..\Source\Base\**" />
+    <Compile Remove="..\Source\Entities\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="..\Source\PlatformerGame.cs" />
+  </ItemGroup>
+  <ItemGroup>
     <PackageReference Include="MonoGame.Framework.DesktopGL" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\Core.csproj" />
   </ItemGroup>  
   <Import Project="..\Content\BuildContent.targets" />
 </Project>
